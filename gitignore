@@ -1,0 +1,25 @@
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.DS_Store
+
+# Environments
+.venv/
+.env/
+.env.*/
+*.egg-info/
+
+# Data & outputs (keep raw data out of git unless small/open)
+data/
+!data/.keep
+
+# Plots/figures (optional to ignore if large)
+figures/
+outputs/
+
+# Colab/VSCode
+*.log
+*.code-workspace
